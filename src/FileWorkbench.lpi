@@ -4,9 +4,6 @@
     <Version Value="13"/>
     <PathDelim Value="\"/>
     <General>
-      <Flags>
-        <CompatibilityMode Value="True"/>
-      </Flags>
       <SessionStorage Value="InProjectDir"/>
       <Title Value="File Workbench"/>
       <Scaled Value="True"/>
@@ -26,13 +23,13 @@
       <AutoIncrementBuild Value="True"/>
       <MajorVersionNr Value="1"/>
       <MinorVersionNr Value="1"/>
-      <BuildNr Value="229"/>
+      <BuildNr Value="230"/>
       <Language Value="0809"/>
       <Attributes pvaDebug="True"/>
       <StringTable Comments="File Renamer and Metadata processor" CompanyName="Inspector Mike Pty Ltd" FileDescription="File Workbench" LegalCopyright="(c) 2022" ProductName="FileRenamer2"/>
     </VersionInfo>
-    <BuildModes Count="1">
-      <Item1 Name="Default" Default="True"/>
+    <BuildModes>
+      <Item Name="Default" Default="True"/>
     </BuildModes>
     <PublishOptions>
       <Version Value="2"/>
@@ -42,96 +39,96 @@
         <CommandLineParams Value="&quot;E:\P\Personal\Pictures\Unsorted\By Date&quot;"/>
       </local>
       <FormatVersion Value="2"/>
-      <Modes Count="1">
-        <Mode0 Name="default">
+      <Modes>
+        <Mode Name="default">
           <local>
             <CommandLineParams Value="&quot;E:\P\Personal\Pictures\Unsorted\By Date&quot;"/>
           </local>
-        </Mode0>
+        </Mode>
       </Modes>
     </RunParams>
-    <RequiredPackages Count="5">
-      <Item1>
+    <RequiredPackages>
+      <Item>
         <PackageName Value="IM.database"/>
-      </Item1>
-      <Item2>
+      </Item>
+      <Item>
         <PackageName Value="IM.forms"/>
-      </Item2>
-      <Item3>
+      </Item>
+      <Item>
         <PackageName Value="fpexif_pkg"/>
-      </Item3>
-      <Item4>
+      </Item>
+      <Item>
         <PackageName Value="LazControls"/>
-      </Item4>
-      <Item5>
+      </Item>
+      <Item>
         <PackageName Value="LCL"/>
-      </Item5>
+      </Item>
     </RequiredPackages>
-    <Units Count="13">
-      <Unit0>
+    <Units>
+      <Unit>
         <Filename Value="FileWorkbench.lpr"/>
         <IsPartOfProject Value="True"/>
-      </Unit0>
-      <Unit1>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\StringScriptor.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit1>
-      <Unit2>
+      </Unit>
+      <Unit>
         <Filename Value="Display\FormFileWorkbench.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="frmFileWorkbench"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-      </Unit2>
-      <Unit3>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\Tags.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit3>
-      <Unit4>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\TagMultimedia.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit4>
-      <Unit5>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\uShellDragDrop.pp"/>
         <IsPartOfProject Value="True"/>
-      </Unit5>
-      <Unit6>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\TagEXIF.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit6>
-      <Unit7>
+      </Unit>
+      <Unit>
         <Filename Value="Display\DialogScanFolder.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="dlgScanFolder"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-      </Unit7>
-      <Unit8>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\ThreadFolderParser.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit8>
-      <Unit9>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\TagFileSystem.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit9>
-      <Unit10>
+      </Unit>
+      <Unit>
         <Filename Value="Display\DialogConvertVideo.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="dlgConvertVideo"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-      </Unit10>
-      <Unit11>
+      </Unit>
+      <Unit>
         <Filename Value="Display\DialogRenameOptions.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="dlgRenameOptions"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-      </Unit11>
-      <Unit12>
+      </Unit>
+      <Unit>
         <Filename Value="Classes\TagVideoNFO.pas"/>
         <IsPartOfProject Value="True"/>
-      </Unit12>
+      </Unit>
     </Units>
   </ProjectOptions>
   <CompilerOptions>
@@ -173,22 +170,22 @@
     </Other>
   </CompilerOptions>
   <Debugging>
-    <Exceptions Count="5">
-      <Item1>
+    <Exceptions>
+      <Item>
         <Name Value="EAbort"/>
-      </Item1>
-      <Item2>
+      </Item>
+      <Item>
         <Name Value="ECodetoolError"/>
-      </Item2>
-      <Item3>
+      </Item>
+      <Item>
         <Name Value="EFOpenError"/>
-      </Item3>
-      <Item4>
+      </Item>
+      <Item>
         <Name Value="EFpExif"/>
-      </Item4>
-      <Item5>
+      </Item>
+      <Item>
         <Name Value="EXMLReadError"/>
-      </Item5>
+      </Item>
     </Exceptions>
   </Debugging>
 </CONFIG>

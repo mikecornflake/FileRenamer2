@@ -8,7 +8,7 @@ object dlgConvertVideo: TdlgConvertVideo
   ClientHeight = 368
   ClientWidth = 775
   Position = poMainFormCenter
-  LCLVersion = '4.99.0.0'
+  LCLVersion = '5.99.0.0'
   OnCreate = FormCreate
   object pbFiles: TProgressBar
     Left = 0
@@ -73,15 +73,6 @@ object dlgConvertVideo: TdlgConvertVideo
         ParentColor = False
         ParentFont = False
       end
-      object edtMPG: TEdit
-        Left = 13
-        Height = 23
-        Top = 104
-        Width = 747
-        Anchors = [akTop, akLeft, akRight]
-        TabOrder = 0
-        Text = '-y -i %INPUT% -crf 20 -vcodec libx264 -vf yadif -preset slow -c:a aac -ar 48000 -b:a 128k -keyint_min 25 -g 25 %OUTPUT%'
-      end
       object Label3: TLabel
         Left = 13
         Height = 15
@@ -98,6 +89,21 @@ object dlgConvertVideo: TdlgConvertVideo
         Top = 148
         Width = 747
         Anchors = [akTop, akLeft, akRight]
+        TabOrder = 0
+        Text = '-y -i %INPUT% -crf 20 -vcodec libx264 -vf yadif -preset slow -c:a aac -ar 48000 -b:a 128k -keyint_min 25 -g 25 %OUTPUT%'
+      end
+      object edtMPG: TComboBox
+        Left = 13
+        Height = 23
+        Top = 104
+        Width = 747
+        Anchors = [akTop, akLeft, akRight]
+        ItemHeight = 15
+        ItemIndex = 0
+        Items.Strings = (
+          '-y -i %INPUT% -crf 20 -vcodec libx264 -vf yadif -preset slow -c:a aac -ar 48000 -b:a 128k -keyint_min 25 -g 25 %OUTPUT%'
+          '-y -i %INPUT% -map 0:v:0 -map 0:a? -map 0:s? -vf yadif -c:v h264_qsv -global_quality 20 -preset slow -c:a aac -ar 48000 -b:a 128k -c:s copy %OUTPUT%'
+        )
         TabOrder = 1
         Text = '-y -i %INPUT% -crf 20 -vcodec libx264 -vf yadif -preset slow -c:a aac -ar 48000 -b:a 128k -keyint_min 25 -g 25 %OUTPUT%'
       end

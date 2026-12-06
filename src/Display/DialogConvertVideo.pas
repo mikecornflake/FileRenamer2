@@ -14,7 +14,7 @@ Type
     btnFixDateTime: TButton;
     btnStart: TButton;
     btnClose: TButton;
-    edtMPG: TEdit;
+    edtMPG: TComboBox;
     edtWMV: TEdit;
     Label1: TLabel;
     Label2: TLabel;
