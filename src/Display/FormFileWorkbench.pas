@@ -92,8 +92,6 @@ Type
     Procedure LoadLocalSettings(oInifile: TIniFile); Override;
     Procedure SaveLocalSettings(oInifile: TIniFile); Override;
 
-    Procedure UpdateOptions(FFormOption: TFormOptions); Override;
-
     Function RenameFile(AOriginal, ADestination: String): Boolean;
 
     Property RootPath: String read FRootPath;
@@ -873,15 +871,6 @@ Begin
   oInifile.WriteBool('Metadata', 'Process', FProcessMeta);
 
   fmeGrid.SaveSettings(oInifile);
-End;
-
-Procedure TfrmFileWorkbench.UpdateOptions(FFormOption: TFormOptions);
-Begin
-  Inherited UpdateOptions(FFormOption);
-
-  If olMultilineGrid In FFormOption Then
-    If fmeGrid.UseMultilineDefaults Then
-      fmeGrid.AllowMultiline := FOptions.MultilineGridDefaults;
 End;
 
 Function TfrmFileWorkbench.RenameFile(AOriginal, ADestination: String): Boolean;

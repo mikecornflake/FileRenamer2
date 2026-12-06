@@ -266,6 +266,9 @@ inherited frmFileWorkbench: TfrmFileWorkbench
   inherited ilImages: TImageList[3]
   end
   inherited mnuMain: TMainMenu[4]
+    inherited mnuOptions: TMenuItem
+      Visible = False
+    end
   end
   object imgToolbar: TImageList[5]
     Left = 112
